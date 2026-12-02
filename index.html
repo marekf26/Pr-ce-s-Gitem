@@ -9,40 +9,48 @@
     <h1>Git</h1>
     <h2>Zaklad nastaveni</h2>
     <h2>Zakladni repo</h2>
-    git config
-Nastaví uživatelské jméno a e-mail, které se připojují ke všem commitům. Nastavení je potřeba provést před první prací s Gitem.
+git status
+Zobrazí stav repozitáře: které soubory byly změněny nebo jsou nové (před git add) a které jsou připravené k commitu (po git add).
 
 Syntaxe:
 
-git config --global user.name "Vaše Jméno"
-git config --global user.email "vasemail@example.com"
+git status
 Příklad:
 
-git config --global user.name "Jan Novák"
-git config --global user.email "jan.novak@example.com"
-Upozornění: přepínač --global nastaví hodnoty pro všechny repozitáře daného uživatele v počítači.
-
-git config --global init.defaultBranch
-Nastaví výchozí název větve u nově inicializovaných repozitářů. Git při git init může vypsat hint o výchozí větvi (master); hint lze ignorovat.
+git status
+git commit -m
+Zapíše změny ze staging area do historie projektu s krátkou zprávou (commit message).
 
 Syntaxe:
 
-git config --global init.defaultBranch <název>
+git commit -m "zpráva"
 Příklad:
 
-git config --global init.defaultBranch main
-2. Zakládání repozitáře a commity
-git init
-Inicializuje repozitář: řekne Gitu, aby začal sledovat projekt. Vytvoří skrytou složku .git, do které Git ukládá informace o změnách a verzích. Nezáleží na tom, zda je složka prázdná, nebo už obsahuje soubory.
+git commit -m "Přidání nové funkce pro generování PDF"
+Upozornění: commit message má jasně vystihovat změnu. Dobré příklady: "Oprava chybného zobrazení na mobilních zařízeních", "Optimized loading times". Špatné příklady: "Update", "asdf", "Bugfix", "Finální verze". Příliš rozsáhlý commit je lepší rozdělit na více menších.
+
+3. Historie
+git log
+Zobrazí všechny commity: hash, autora, datum a čas a commit message. Nejnovější commit je nahoře.
 
 Syntaxe:
 
-git init
+git log
 Příklad:
 
-git init
+git log
 Výstup:
 
-Initialized empty Git repository in /home/example/repository/.git/
+commit d2943f9113cb7240b359bd08af3b51a5d51fb8a5
+Author: Váš Username <vasemail@example.com>
+Date:   Mon Sep 16 12:50:00 2024 +0200
+
+    Added new feature for customer login
+
+commit 8a7b91cee1b3fd5aafd5838a2867dfedcd92f227
+Author: Váš Username <vasemail@example.com>
+Date:   Mon Sep 14 11:50:00 2024 +0200
+
+    Initial commit
 </body>
 </html>
