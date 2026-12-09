@@ -1,38 +1,37 @@
-<h1>Práce s Gitem</h1>
-<h2>1. Základní nastavení</h2>
-### `git config`
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Git</h1>
+    <h2>Zaklad nastaveni</h2>
+    <h2>Zakladni repo</h2>
+    <h1>Úvod do Gitu</h1>
+<p>Git je nejpoužívanější verzovací systém na světě. Automaticky sleduje všechny změny v projektu (přidání, úpravy i smazání souborů), uchovává historii včetně autora a času a umožňuje vrátit se k libovolné předchozí verzi. Nahrazuje ruční zálohování typu projekt_v1, projekt_v2.
 
-Nastaví uživatelské jméno a e-mail, které se připojují ke všem commitům. Nastavení je potřeba provést před první prací s Gitem.
+Hlavní výhody:
 
-Syntaxe:
+Automatizace: o verzování se stará Git.
+Historie: každá změna je zaznamenána včetně autora a data.
+Záloha a přístup odkudkoliv: po nahrání na GitHub nebo GitLab.
+Větvení: nová funkce nebo oprava chyby bez zásahu do hlavní části projektu.
+Spolupráce: více lidí pracuje na jednom projektu bez přepisování změn.
+Základní pojmy:
 
-```bash
-git config --global user.name "Vaše Jméno"
-git config --global user.email "vasemail@example.com"
-```
+Pojem	Význam
+Repozitář	Složka s projektem a celou historií změn; může být lokální i vzdálený (GitHub, GitLab).
+Commit	Záznam změn v historii projektu, "fotografie" projektu v daném čase; milník, ke kterému se lze vrátit.
+Init	První commit a inicializace repozitáře; výchozí bod, od kterého Git sleduje změny.
+Branch (větev)	Paralelní vývojová cesta nezávislá na hlavní časové ose projektu.
+Merge	Sloučení vedlejší větve zpět do hlavní.
+Merge conflict	Situace, kdy obě větve upravily stejné místo v kódu a Git nedokáže rozhodnout, kterou verzi zachovat.
+Staging area	Prostor, do kterého se vkládají změny určené k commitu (jako nákupní košík v e-shopu).
+Remote	Vzdálený repozitář, typicky pojmenovaný origin.
+Git nemá grafické rozhraní, ovládá se příkazy v terminálu. Vývojová prostředí (např. Visual Studio Code) umožňují správu částečně graficky.</p>
 
-Příklad:
 
-```bash
-git config --global user.name "Jan Novák"
-git config --global user.email "jan.novak@example.com"
-```
-
-Upozornění: přepínač `--global` nastaví hodnoty pro všechny repozitáře daného uživatele v počítači.
-
-### `git config --global init.defaultBranch`
-
-Nastaví výchozí název větve u nově inicializovaných repozitářů. Git při `git init` může vypsat hint o výchozí větvi (`master`); hint lze ignorovat.
-
-Syntaxe:
-
-```bash
-git config --global init.defaultBranch <název>
-```
-
-Příklad:
-
-```bash
-git config --global init.defaultBranch main
-```
-<h2>2. Zakládání repozitáře a commity</h2>
+</body>
+</html>
